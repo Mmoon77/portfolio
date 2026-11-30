@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Deebot X2 旗舰扫地机交互 — 沈琦</title>
+  <meta name="description" content="负责 Deebot X2 的软件交互，重做首页层级、操作路径和多地图流程。">
+  <meta property="og:title" content="Deebot X2 旗舰扫地机交互 — 沈琦">
+  <meta property="og:description" content="负责 Deebot X2 的软件交互，重做首页层级、操作路径和多地图流程。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css?v=62e6c893">
+</head>
+<body class="theme-dark">
+  <a class="skip" href="#main">跳到正文</a>
+  
+<header class="nav-wrap">
+  <nav class="nav" aria-label="主导航">
+    <a class="brand" href="../index.html">
+      <span class="brand-name">沈琦</span>
+      <span class="brand-en">SHEN QI</span>
+    </a>
+    <div class="nav-links"><a href="../index.html#work"><span class="nav-en">WORK</span><span class="nav-cn">作品</span></a><a href="../index.html#experience"><span class="nav-en">CAREER</span><span class="nav-cn">经历</span></a><a href="../index.html#contact"><span class="nav-en">CONTACT</span><span class="nav-cn">联系</span></a></div>
+    <a class="btn btn-small" href="../assets/resume.pdf" download>简历<svg class="icon-download" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a>
+  </nav>
+</header>
+  <main id="main">
+
+    <article class="project">
+      <header class="project-head">
+        <a class="back" href="../index.html#work">← 返回作品</a>
+        <p class="eyebrow">科沃斯机器人 · 交互设计师 · 2022.04 — 2023.09</p>
+        <h1>Deebot X2 旗舰扫地机交互</h1>
+        <p class="project-summary">负责 Deebot X2 的软件交互，重做首页层级、操作路径和多地图流程。</p>
+        <div class="project-metrics"><span><b>40+</b>界面流转问题解决</span><span><b>16 位</b>用户深度访谈</span><span><b>94%</b>内部 Beta 好评率</span></div>
+      </header>
+      <div class="project-cover cover--photo" aria-hidden="true"><img src="../assets/projects/ecovacs-deebot-x2/map-status.png" alt=""></div>
+      <div class="prose">
+        <h2>背景</h2>
+<p>Deebot X2 是科沃斯 2023 年的旗舰扫地机。机身从圆形改成方形，顶部做平，传感器内嵌。我负责这款产品的软件交互。</p>
+<h2>问题</h2>
+<p>方形机身带来三个麻烦。顶部做平、传感器内嵌，感知和避障能力下降；圆形的绕障方案已经很成熟，改方形后磕碰更严重；方形本来能改善直角边清洁，受算法和传感器限制，实际角落清洁没有明显起色。</p>
+<p>硬件变弱，软件交互得把用户能感觉到的体验补回来。</p>
+<p>交互上还有两处卡点。首页把「一键快速启动」放在最显眼的位置，「智能模式」藏在后面。两个都是一点就开始，区别在智能模式（新版叫 AI 模式）会按房间和地面调吸力、拖盘湿度和清扫次数，一键启动全场用一套参数。用户分不清这两个，知道有智能模式也不用。另外，功能设置要靠首页上滑才能拉出来，不少用了很久的用户根本不知道有这个操作。</p>
+<h2>研究</h2>
+<p>线上问卷、入户访谈，加用户座谈，重点看首次建图、多楼层切换、地毯增压和沿边清扫。</p>
+<p>方向最后定成更简约、更省力：房间标注、上划操作、分区清晰保留，字体太小、入口太深的改掉。</p>
+<figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/research-1.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/research-1.jpg" alt="第一轮访谈：7 位用户的任务卡片，逐处标出卡点（姓名与照片已隐去）"></a><figcaption>第一轮访谈：7 位用户的任务卡片，逐处标出卡点（姓名与照片已隐去）</figcaption></figure>
+<p>第二轮换了一组用户，专门看避障和信任。</p>
+<figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/research-2.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/research-2.jpg" alt="第二轮访谈：避障与信任（同样隐去个人信息）"></a><figcaption>第二轮访谈：避障与信任（同样隐去个人信息）</figcaption></figure>
+<h2>取舍</h2>
+<p>3D 2.0 原本要把首页换成全屋 3D 建模，在里面展示科沃斯全系产品。这套操作路径对新手偏重。</p>
+<figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/3d-map.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/3d-map.jpg" alt="3D 2.0 的地图原型：全屋建模里展示全系产品"></a><figcaption>3D 2.0 的地图原型：全屋建模里展示全系产品</figcaption></figure>
+<p>重构把首页层级和操作便利性放在第一位。调研下来，科沃斯用户年龄偏大，3D 那套的学习成本压不下来。最后 3D 2.0 的高端操作整体降为可选，主操作回到 2D 地图，想用的人自己切过去。</p>
+<p>设置入口没动，仍然是上滑展开。挪到首屏能让新用户更容易发现，代价是打断老用户已经形成的操作习惯，最后选的是不改，改的是展开之后的内容。</p>
+<h2>重构</h2>
+<p>重排首页的信息层级和操作路径。启动从圆形图标换成整条带文字的按钮，主操作一眼能找到；原来在地图旁边单独飘着的「省心模式」，变成「全屋清洁」旁边的 AI 开关，用不用智能、当下就能决定；底部四个标签（区域、自动、家居、自定义）收成「通用」和「定制」两个，通用管全屋一套参数，定制放存好的清洁方案。</p>
+<div class="figure-row"><figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/old-home.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/old-home.png" alt="改前：四个标签，启动是圆形按钮"></a><figcaption>改前：四个标签，启动是圆形按钮</figcaption></figure><figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/new-home.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/new-home.png" alt="改后：两个标签，启动整条化，AI 开关前置"></a><figcaption>改后：两个标签，启动整条化，AI 开关前置</figcaption></figure></div>
+<p>参数从一堆卡片收成三项，放在启动按钮下面：清洁偏好（扫地、拖地、边扫边拖、先扫后拖）、吸力四档、清扫次数，每项配一句说明。原来的拖地模式、快速清洁、清洁顺序不再占面板主位。</p>
+<p>定制面板也收紧了，从两张方案卡加一个管理按钮，变成一张方案卡加一个编辑按钮。</p>
+<p>整个过程中解决 40+ 项界面流转冲突和操作歧义。用户反馈整理成需求清单，和产品、研发一起排优先级。</p>
+<h2>验证</h2>
+<p>内部 Beta 16 位用户，App 交互好评率 94%。</p>
+<h2>结果</h2>
+<p>X2 上市前，软件体验按新方案交付完成。</p>
+<div class="photo-grid photo-grid--two"><figure><a href="../assets/projects/ecovacs-deebot-x2/app-working.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/app-working.jpg" alt="X2 App 工作状态"></a><figcaption>X2 App 工作状态</figcaption></figure><figure><a href="../assets/projects/ecovacs-deebot-x2/feature-architecture.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/feature-architecture.png" alt="地宝产品功能架构"></a><figcaption>地宝产品功能架构</figcaption></figure></div>
+      </div>
+      <nav class="project-nav" aria-label="项目导航">
+        <a href="efcon-ics-studio.html"><span>上一篇</span>← ICS Studio 工业编程软件</a>
+        
+      </nav>
+    </article>
+    
+  </main>
+  
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-name">沈琦</p>
+      <p class="footer-note">整机产品经理 · 机器人 / 智能硬件 · 苏州 · 上海 · 杭州</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:Sq970203@gmail.com">Sq970203@gmail.com</a>
+      <a href="../assets/resume.pdf" download>简历 PDF</a>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 沈琦 · 用 Markdown 维护，随时更新</p>
+</footer>
+  <script src="../script.js?v=30464ae3" defer></script>
+</body>
+</html>

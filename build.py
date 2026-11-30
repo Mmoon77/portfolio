@@ -329,6 +329,7 @@ def page(title: str, description: str, body: str, base: str = "", body_class: st
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
   <title>{html.escape(title)}</title>
   <meta name="description" content="{html.escape(description)}">
   <meta property="og:title" content="{html.escape(title)}">
@@ -854,7 +855,12 @@ def build() -> None:
         else:
             shutil.copy2(item, dest)
 
-    print(f"Built {len(projects)} projects → {DIST}")
+    docs = ROOT / "docs"
+    if docs.exists():
+        shutil.rmtree(docs)
+    shutil.copytree(DIST, docs)
+
+    print(f"Built {len(projects)} projects → {DIST} (mirrored to docs/)")
 
 
 def serve() -> None:
