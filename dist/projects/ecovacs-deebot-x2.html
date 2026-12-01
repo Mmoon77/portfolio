@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
-  <title>Deebot X2 旗舰扫地机交互 — 沈琦</title>
-  <meta name="description" content="负责 Deebot X2 的软件交互，重做首页层级、操作路径和多地图流程。">
-  <meta property="og:title" content="Deebot X2 旗舰扫地机交互 — 沈琦">
-  <meta property="og:description" content="负责 Deebot X2 的软件交互，重做首页层级、操作路径和多地图流程。">
+  <title>Goat G1 与地宝 X2 交互 — 沈琦</title>
+  <meta name="description" content="先做 Goat G1 割草机器人的交互重构，再负责地宝 X2 的软件交互。">
+  <meta property="og:title" content="Goat G1 与地宝 X2 交互 — 沈琦">
+  <meta property="og:description" content="先做 Goat G1 割草机器人的交互重构，再负责地宝 X2 的软件交互。">
   <meta property="og:type" content="website">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../style.css?v=62e6c893">
+  <link rel="stylesheet" href="../style.css?v=e33b9c03">
 </head>
 <body class="theme-dark">
   <a class="skip" href="#main">跳到正文</a>
@@ -30,39 +30,49 @@
     <article class="project">
       <header class="project-head">
         <a class="back" href="../index.html#work">← 返回作品</a>
-        <p class="eyebrow">科沃斯机器人 · 交互设计师 · 2022.04 — 2023.09</p>
-        <h1>Deebot X2 旗舰扫地机交互</h1>
-        <p class="project-summary">负责 Deebot X2 的软件交互，重做首页层级、操作路径和多地图流程。</p>
+        <p class="eyebrow">科沃斯机器人 · UXD → 软件产品 · 2022.04 — 2023.09</p>
+        <h1>Goat G1 与地宝 X2 交互</h1>
+        <p class="project-summary">先做 Goat G1 割草机器人的交互重构，再负责地宝 X2 的软件交互。</p>
         <div class="project-metrics"><span><b>40+</b>界面流转问题解决</span><span><b>16 位</b>用户深度访谈</span><span><b>94%</b>内部 Beta 好评率</span></div>
       </header>
       <div class="project-cover cover--photo" aria-hidden="true"><img src="../assets/projects/ecovacs-deebot-x2/map-status.png" alt=""></div>
       <div class="prose">
         <h2>背景</h2>
-<p>Deebot X2 是科沃斯 2023 年的旗舰扫地机。机身从圆形改成方形，顶部做平，传感器内嵌。我负责这款产品的软件交互。</p>
-<h2>问题</h2>
+<p>进科沃斯时先参与 Goat G1 割草机器人的交互重构，之后转到地宝线。</p>
+<p><strong>Goat G1</strong></p>
+<p>初版沿用和地宝一样的交互和引导界面。两个产品场景不同：地宝在室内，Goat 在户外，直射光下地宝那套浅色、低对比的界面几乎看不清；地宝主要面向国内用户，Goat 纯做海外，用户习惯也不一样。重构因此而来。</p>
+<p><strong>地宝 X2</strong></p>
+<p>Deebot X2 是 2023 年的旗舰扫地机，机身从圆形改成方形，顶部做平，传感器内嵌。我负责这款产品的软件交互。</p>
 <p>方形机身带来三个麻烦。顶部做平、传感器内嵌，感知和避障能力下降；圆形的绕障方案已经很成熟，改方形后磕碰更严重；方形本来能改善直角边清洁，受算法和传感器限制，实际角落清洁没有明显起色。</p>
 <p>硬件变弱，软件交互得把用户能感觉到的体验补回来。</p>
-<p>交互上还有两处卡点。首页把「一键快速启动」放在最显眼的位置，「智能模式」藏在后面。两个都是一点就开始，区别在智能模式（新版叫 AI 模式）会按房间和地面调吸力、拖盘湿度和清扫次数，一键启动全场用一套参数。用户分不清这两个，知道有智能模式也不用。另外，功能设置要靠首页上滑才能拉出来，不少用了很久的用户根本不知道有这个操作。</p>
-<h2>研究</h2>
+<h2>我负责哪些</h2>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>我的工作</th></tr></thead><tbody><tr><td>Goat G1 割草机器人</td><td>交互重构</td></tr><tr><td>Deebot X2 旗舰机</td><td>用户研究、交互重构、上市前软件交付</td></tr><tr><td>T30 / X2 任务与设置链路</td><td>高频操作链路优化</td></tr></tbody></table></div>
+<h2>主要工作</h2>
+<h3>Goat G1 重构</h3>
+<p>改前直接套用地宝的框架：四个标签、圆形按钮、浅色底。改后把运行状态提到最上面，割草时长、面积、进度三个数一眼能读；主操作换成整条按钮，配色加深，强光下也看得清。</p>
+<div class="figure-row"><figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/goat-before.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/goat-before.png" alt="改前：地宝式的四标签和圆形按钮"></a><figcaption>改前：地宝式的四标签和圆形按钮</figcaption></figure><figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/goat-after.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/goat-after.png" alt="改后：状态前置，整条主按钮，高对比"></a><figcaption>改后：状态前置，整条主按钮，高对比</figcaption></figure></div>
+<h3>Deebot X2 交互</h3>
+<h4>研究</h4>
 <p>线上问卷、入户访谈，加用户座谈，重点看首次建图、多楼层切换、地毯增压和沿边清扫。</p>
 <p>方向最后定成更简约、更省力：房间标注、上划操作、分区清晰保留，字体太小、入口太深的改掉。</p>
 <figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/research-1.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/research-1.jpg" alt="第一轮访谈：7 位用户的任务卡片，逐处标出卡点（姓名与照片已隐去）"></a><figcaption>第一轮访谈：7 位用户的任务卡片，逐处标出卡点（姓名与照片已隐去）</figcaption></figure>
 <p>第二轮换了一组用户，专门看避障和信任。</p>
 <figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/research-2.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/research-2.jpg" alt="第二轮访谈：避障与信任（同样隐去个人信息）"></a><figcaption>第二轮访谈：避障与信任（同样隐去个人信息）</figcaption></figure>
-<h2>取舍</h2>
+<h4>取舍</h4>
 <p>3D 2.0 原本要把首页换成全屋 3D 建模，在里面展示科沃斯全系产品。这套操作路径对新手偏重。</p>
 <figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/3d-map.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/3d-map.jpg" alt="3D 2.0 的地图原型：全屋建模里展示全系产品"></a><figcaption>3D 2.0 的地图原型：全屋建模里展示全系产品</figcaption></figure>
 <p>重构把首页层级和操作便利性放在第一位。调研下来，科沃斯用户年龄偏大，3D 那套的学习成本压不下来。最后 3D 2.0 的高端操作整体降为可选，主操作回到 2D 地图，想用的人自己切过去。</p>
 <p>设置入口没动，仍然是上滑展开。挪到首屏能让新用户更容易发现，代价是打断老用户已经形成的操作习惯，最后选的是不改，改的是展开之后的内容。</p>
-<h2>重构</h2>
+<h4>重构</h4>
+<p>首页有两个交互卡点。一是把「一键快速启动」放得最显眼，「智能模式」藏在后面：两个都是一点就开始，区别在智能模式（新版叫 AI 模式）会按房间和地面调吸力、拖盘湿度和清扫次数，一键启动全场一套参数，用户分不清，知道也不用。二是功能设置要靠上滑才能拉出来，不少用了很久的用户不知道有这个操作。</p>
 <p>重排首页的信息层级和操作路径。启动从圆形图标换成整条带文字的按钮，主操作一眼能找到；原来在地图旁边单独飘着的「省心模式」，变成「全屋清洁」旁边的 AI 开关，用不用智能、当下就能决定；底部四个标签（区域、自动、家居、自定义）收成「通用」和「定制」两个，通用管全屋一套参数，定制放存好的清洁方案。</p>
 <div class="figure-row"><figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/old-home.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/old-home.png" alt="改前：四个标签，启动是圆形按钮"></a><figcaption>改前：四个标签，启动是圆形按钮</figcaption></figure><figure class="figure"><a href="../assets/projects/ecovacs-deebot-x2/new-home.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/new-home.png" alt="改后：两个标签，启动整条化，AI 开关前置"></a><figcaption>改后：两个标签，启动整条化，AI 开关前置</figcaption></figure></div>
 <p>参数从一堆卡片收成三项，放在启动按钮下面：清洁偏好（扫地、拖地、边扫边拖、先扫后拖）、吸力四档、清扫次数，每项配一句说明。原来的拖地模式、快速清洁、清洁顺序不再占面板主位。</p>
 <p>定制面板也收紧了，从两张方案卡加一个管理按钮，变成一张方案卡加一个编辑按钮。</p>
 <p>整个过程中解决 40+ 项界面流转冲突和操作歧义。用户反馈整理成需求清单，和产品、研发一起排优先级。</p>
-<h2>验证</h2>
+<h4>验证</h4>
 <p>内部 Beta 16 位用户，App 交互好评率 94%。</p>
-<h2>结果</h2>
+<h2>成果</h2>
 <p>X2 上市前，软件体验按新方案交付完成。</p>
 <div class="photo-grid photo-grid--two"><figure><a href="../assets/projects/ecovacs-deebot-x2/app-working.jpg" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/app-working.jpg" alt="X2 App 工作状态"></a><figcaption>X2 App 工作状态</figcaption></figure><figure><a href="../assets/projects/ecovacs-deebot-x2/feature-architecture.png" target="_blank" rel="noopener"><img src="../assets/projects/ecovacs-deebot-x2/feature-architecture.png" alt="地宝产品功能架构"></a><figcaption>地宝产品功能架构</figcaption></figure></div>
       </div>

@@ -3938,3 +3938,20 @@ body.deck-home {
     padding-right: calc(20px + env(safe-area-inset-right));
   }
 }
+
+/* 表格首列不换行，避免「角色」被拆成两行 */
+.prose table th:first-child,
+.prose table td:first-child {
+  white-space: nowrap;
+}
+
+.prose table th:nth-child(2),
+.prose table td:nth-child(2) {
+  white-space: nowrap;
+}
+
+/* 两列表格里第二列是正文，取消不换行 */
+.prose table th:nth-child(2),
+.prose table td:nth-child(2) {
+  white-space: normal;
+}

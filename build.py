@@ -32,26 +32,26 @@ EXPERIENCE = [
     {
         "period": "2025.03 — 2026.08",
         "company": "追觅科技",
-        "role": "整机产品经理",
-        "desc": "入职先做割草机器人软件产品，3 个月后转岗整机；负责 A4 AWD、A3 AWD、A3 AWD Pro 的产品定义，参与 A1 Pro、A2 的 2026 降本版本，评审 NPI 各阶段，推动 A3 双平台量产。",
+        "role": "整机产品经理（软件产品 → 整机）",
+        "desc": "项目：割草机器人 A3 双平台（A3 AWD / A3 AWD Pro）、A4 AWD。入职先做软件产品，3 个月后转整机；负责 A1 Pro、A2 迭代机型的规格与上市，评审 NPI 各阶段，推动 A3 双平台量产。",
     },
     {
         "period": "2023.09 — 2025.03",
         "company": "英孚康工业",
-        "role": "交互设计师",
-        "desc": "做 ICS Studio 的梯形图 / SFC 功能迭代，也做了 Visual Pro 从 0 到 1 的产品规划和交付。",
+        "role": "软件产品兼交互",
+        "desc": "项目：ICS Studio 梯形图 / SFC 功能迭代、Visual Pro 从 0 到 1。负责产品规划与交付，也承担交互方案。",
     },
     {
         "period": "2022.04 — 2023.09",
         "company": "科沃斯机器人",
-        "role": "交互设计师",
-        "desc": "负责 Deebot X2 / T30 的软件交互，做用户研究和交互重构，完成 X2 上市前交付。",
+        "role": "UXD → 软件产品",
+        "desc": "项目：Goat G1 割草机器人、Deebot X2 旗舰交互、T30 / X2 任务与设置链路。从 UXD 转做软件产品，先做割草机器人交互，后负责地宝线。",
     },
     {
         "period": "2020.10 — 2022.03",
         "company": "麒盛科技",
         "role": "UI 设计师",
-        "desc": "做欧洲市场智能硬件配套软件的多端体验设计，8 款产品覆盖 iOS / Android / iPad / Web。",
+        "desc": "项目：8 款智能硬件配套软件，覆盖 iOS / Android / iPad / Web。做欧洲市场多端体验设计。",
     },
     {
         "period": "2015.09 — 2019.06",
@@ -481,7 +481,7 @@ def project_gallery(project: dict, key: str = "gallery") -> str:
 SHORT_NAMES = {
     "dreame-lawnmower": "割草机器人 A3 / A4",
     "efcon-ics-studio": "ICS Studio",
-    "ecovacs-deebot-x2": "Deebot X2",
+    "ecovacs-deebot-x2": "Goat G1 / 地宝 X2",
 }
 
 
